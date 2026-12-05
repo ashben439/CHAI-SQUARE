@@ -153,7 +153,7 @@ gap:20px;
         justify-content:center;
     }
     .hero{
-        flex-direction:column;
+        flex-direction:column;   
         padding: 50px 7%;
         text-align:center;
     }
